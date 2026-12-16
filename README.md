@@ -15,7 +15,7 @@ Open to fresher and junior AI engineering roles, in Ho Chi Minh City or remote. 
 | [Huni-EvalOps](https://github.com/huvimal/Huni-EvalOps) | Blocks pull requests that make a prompt or model worse | Lets an 8-point drop through 0.7% of the time, a fixed threshold 26.9% (simulation, 100 cases) |
 | [ServeBench](https://github.com/huvimal/ServeBench) | Measures what faster LLM inference costs in quality | 8-bit weights: 1.9x faster, no measurable loss. Q4_K_M: six points less accurate |
 
-More: [VietSupport-Copilot](https://github.com/huvimal/VietSupport-Copilot) (LangGraph support agent), [ModelRouter](https://github.com/huvimal/ModelRouter) (LLM gateway with fallback and budgets), [AdapterForge](https://github.com/huvimal/AdapterForge) (a fine-tuned 0.5B model that matches a prompted 7B model, and the simple baseline that beats both), [AI-Security-Regression-Suite](https://github.com/huvimal/AI-Security-Regression-Suite) (attacks on assistants in English and Vietnamese).
+More: [VietSupport-Copilot](https://github.com/huvimal/VietSupport-Copilot) (LangGraph support agent), [ModelRouter](https://github.com/huvimal/ModelRouter) (LLM gateway with fallback and budgets), [AdapterForge](https://github.com/huvimal/AdapterForge) (a fine-tuned 0.5B model that beats a prompted 7B model, and a classic baseline that does as well), [AI-Security-Regression-Suite](https://github.com/huvimal/AI-Security-Regression-Suite) (attacks on assistants in English and Vietnamese).
 
 Each README lists what did not work and what the numbers do not prove. The data is public or generated, never from customers.
 
