@@ -19,6 +19,23 @@ More: [VietSupport-Copilot](https://github.com/huvimal/VietSupport-Copilot) (Lan
 
 Each README lists what did not work and what the numbers do not prove. The data is public or generated, never from customers.
 
+## Try them in your browser
+
+These run entirely in the browser, with nothing to install and no files uploaded.
+
+| Demo | What you can do |
+| --- | --- |
+| [ContractDiff](https://huvimal.github.io/ContractDiff/) | Compare two versions of a contract and see which amounts, deadlines and duties changed |
+| [AgentReplay](https://huvimal.github.io/AgentReplayDebugger/) | Step through an AI agent run and see repeated calls, errors and values that came from nowhere |
+| [TicketRouter](https://huvimal.github.io/TicketDedupRouter/) | Sort support messages into queues, with unsure ones left to a person |
+| [VietKnowledge Workspace](https://huvimal.github.io/VietKnowledge-Workspace/) | Ask your own documents a question in Vietnamese and get the exact passage back |
+| [MeetingFlow](https://huvimal.github.io/MeetingFlow-Realtime/) | Turn Vietnamese meeting notes into tasks with owners and dates |
+| [PropertyData Copilot](https://huvimal.github.io/PropertyData-Copilot/) | Turn Vietnamese property listings into a table that shows where each value came from |
+| [Huni Catalog AI](https://huvimal.github.io/Huni-Catalog-AI/) | Match the same product across two shop catalogues with a 75 KB model |
+| [DemandPilot](https://huvimal.github.io/DemandPilot/) | Forecast demand from a spreadsheet, with a range instead of one number |
+| [LogTriageML](https://huvimal.github.io/LogTriageML/) | Group log lines into patterns, about 200,000 lines a second |
+| [SplitSentinel](https://huvimal.github.io/SplitSentinel/) | Find test rows that leaked into training data, near copies included |
+
 ## Tools
 
 - **LLM applications:** RAG, agents, MCP, LangGraph, text-to-SQL, evaluation
