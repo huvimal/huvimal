@@ -8,7 +8,7 @@ Open to fresher and junior AI engineering roles, in Ho Chi Minh City or remote. 
 
 | Project | What it does | Measured result |
 | --- | --- | --- |
-| [VietRAG-Bench](https://github.com/huvimal/VietRAG-Bench) | Answers questions about Vietnam's Labor Code with checked citations | Right article in the top 5 for 86.7% of held-out questions, 73.3% with plain BM25 |
+| [VietRAG-Bench](https://github.com/huvimal/VietRAG-Bench) | Answers questions about Vietnam's Labor Code with checked citations | Right article in the top 5 for 86.7% of test questions, 73.3% with plain BM25. Optimistic: the glossary was built after seeing test errors |
 | [SchemaPilot](https://github.com/huvimal/SchemaPilot) | Turns Vietnamese questions into safe PostgreSQL queries | 36 of 40 test questions correct, up from 21 with the schema alone |
 | [ToolSmith](https://github.com/huvimal/ToolSmith) | AI agent on its own MCP server, attacked through its documents | Rules in code cut successful attacks from 9 to 4 of 30. Prompt warnings had no effect |
 | [InvoiceFlow-VN](https://github.com/huvimal/InvoiceFlow-VN) | Reads Vietnamese invoices offline and catches misread numbers | All 62 readings with wrong or missing numbers were flagged |
